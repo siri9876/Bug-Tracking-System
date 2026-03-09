@@ -1,0 +1,18 @@
+@charset "UTF-8";
+body{
+font-family: Arial;
+text-align:center;
+margin-top:50px;
+}
+
+input,textarea,select{
+padding:8px;
+width:250px;
+}
+
+button{
+padding:10px 20px;
+background-color:green;
+color:white;
+border:none;
+}
